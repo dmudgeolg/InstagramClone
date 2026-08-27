@@ -193,6 +193,9 @@ function Save(props) {
                                 horizontal={true}
                                 MaxVisibleRowCount={3}
                             />
+                            <Text style={[text.grey, text.small, { marginTop: 5, textAlign: 'right' }]}>
+                                {caption.length} characters
+                            </Text>
                         </View>
                         <View>
                             {props.route.params.type ?
